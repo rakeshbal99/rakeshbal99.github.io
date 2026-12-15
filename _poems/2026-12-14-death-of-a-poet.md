@@ -39,9 +39,10 @@ Who do I imagine as dreamy colors of spring,
 Who do I enchant with my jumble of diction,  
 No way flowers are missing in Malabar Gardens,
 
-But perhaps words live on, poetry still survive,  
+But perhaps words live on, worlds live on,  
+<span style="display: inline-block; margin-left: min(12.2em, 38%);">poetry does survive,</span>  
 To find a new enigma for my heart to feel alive,  
 See you there Time, at the end,  
-<span style="display: inline-block; margin-left: min(11.5em, 35%);">very end, but today,</span>  
-I ain't going where you take me far far away  
+<span style="display: inline-block; margin-left: min(10.5em, 32%);">very end, but today,</span>  
+I ain't going where you take me far far away,  
 I ain't going where you take me far far away.
